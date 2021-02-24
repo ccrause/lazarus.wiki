@@ -1,0 +1,7 @@
+## Todo list
+* Add property startExecutable to start gdbserver when debug session starts
+* Simple script-like commands to specify initialization sequence examples:
+  * atbackend.exe - monitor device atmega328p | load (code to target) | break PASCALMAIN (or anywhere else?) | monitor reset
+  * Other examples?
+* Change TBreakLocationEntry to store variable length OrigValue. AVR uses 2 byte break, Xtensa 2 or 3 bytes, ARM 2 or 4 (?) bytes, x86 uses 1 byte, m68k 2 bytes...
+* Call stack code needed for AVR
